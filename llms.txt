@@ -1,0 +1,14 @@
+# Elektro-Nytt AS
+
+- Bransje: Elektrisk installasjonsarbeid
+- Sted: Oslo
+- E-post: post@elektro-nytt.no
+- Telefon: 22 43 01 50
+
+## Tjenester
+
+- Elektrisk installasjon: Arbeid på det faste elektriske anlegget i bygg, for deg som trenger elektriker i Oslo.
+
+## Om nettsiden
+
+Laget av Nettsideferdig (https://nettsideferdig.no/).
